@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 7</title>
+    <script language="JavaScript">
+        let product, quantity, cost;
+            product = ["Мишка", "Серп", "Стрічка", "Машинка", "Мило", "Совок"];
+            quantity = ["105", "200", "150", "100", "50", "222"];
+            cost = ["26", "11", "90", "9", "13", "20"];
+
+        function loadProducts() {
+            for (let i = 0; i < product.length; i++) {
+                let option = document.createElement("option");
+                option.text = product[i];
+                option.value = product[i];
+
+                main_form.t_search.add(option);
+            }
+        }
+
+        function func1() {
+            let item = main_form.t_search.value;
+
+            for (let i = 0; i < product.length; i++) {
+                if (item === product[i]) {
+                    main_form.t_product.value = product[i];
+                    main_form.t_quantity.value = quantity[i];
+                    main_form.t_cost.value = cost[i];
+                }
+            }
+        }
+
+        function func2() {
+            let item = main_form.t_search.value;
+
+            for (let i = 0; i < product.length; i++) {
+                if (item === product[i]) {
+                    main_form.t_sumcost.value = cost[i] * quantity[i];
+                }
+            }
+        }
+    </script>
+</head>
+
+<body onload="loadProducts()">
+
+    <a style="display: block; text-align: right;" href="lab1.html">До завдань</a>
+
+    <h3>Завдання 7</h3>
+
+    <form id="main_form">
+
+        Виберіть товар:
+        <select id="t_search"></select><br>
+
+        <input type="button" onclick="func1();" value="Знайти"><br>
+        <input type="button" onclick="func2();" value="Загальна сума"><br>
+
+        Товар <input type="text" size="50" id="t_product"><br>
+        Кількість <input type="text" size="50" id="t_quantity"><br>
+        Ціна <input type="text" size="50" id="t_cost"><br>
+        Загальна ціна <input type="text" size="50" id="t_sumcost"><br>
+
+    </form>
+
+</body>
+
+</html>

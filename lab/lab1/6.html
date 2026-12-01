@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 6</title>
+    <script language="JavaScript">
+        let product, quantity, cost; 
+            product = ["Мишка", "Серп", "Стрічка", "Машинка", "Мило", "Совок"] 
+            quantity = ["105", "200", "150", "100", "50", "222"]
+            cost = ["26", "11", "90", "9", "13", "20"]
+            
+            function func1(){
+                main_form.t_product.value = "";
+                main_form.t_quantity.value = "";
+                main_form.t_cost.value = "";
+                main_form.t_sumcost.value = "";
+                let item = document.getElementById("t_search").value;
+                for(let i = 0;i < 6;i++){
+                    if(item.toLowerCase() === product[i].toLowerCase()){
+                        main_form.t_product.value = product[i];
+                        main_form.t_quantity.value = quantity[i];
+                        main_form.t_cost.value = cost[i];
+                    }
+                }
+            }
+            function func2() {
+                main_form.t_product.value = "";
+                main_form.t_quantity.value = "";
+                main_form.t_cost.value = "";
+                main_form.t_sumcost.value = "";
+                    let item = document.getElementById("t_search").value;
+                    for (let i = 0; i < 6; i++) {
+                        if (item.toLowerCase() === product[i].toLowerCase()) {
+                            main_form.t_sumcost.value = cost[i] * quantity[i];
+                        }
+                    }
+                }
+
+    </script>
+</head>
+<body>
+    <a style="display: block; text-align: right;" href="lab1.html">До завдань</a>
+    <h3>Забдання 6</h3>
+    <form id="main_form">
+        <input type="text" size="50" id="t_search" value=""><br>
+        <input type="button" onclick="func1();" value="Знайти"><br>
+        <input type="button" onclick="func2();" value="Загальна сума"><br>
+        Товар    <input type="text" size="50" id="t_product" value=""><br>
+        Кількість<input type="text" size="50" id="t_quantity" value=""><br>
+        Ціна     <input type="text" size="50" id="t_cost" value=""><br>
+        загальна ціна<input type="text" size="50" id="t_sumcost" value=""><br>
+    </form>
+</body>
+</html>

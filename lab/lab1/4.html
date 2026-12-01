@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 4</title>
+    <script language="JavaScript">
+        function calc() {
+            let x = 7;
+            let y = 4;
+            let result = x - x * y + (y * y); //7 - 28 + 16 = -5
+            alert(result);
+        }
+        function func(a) {
+            main_form.t_res.value = a;
+        }
+        function func4(){
+            let x, y, res;
+            x = parseInt(fourth_form.t_x.value);
+            y = parseInt(fourth_form.t_y.value);
+            if(x/y > 0) res = (2 * x * y - 3); else
+            if(x > 0 && y < 0) res = (x * y / 3); else
+            res = 2 * x - 3 * y;
+            fourth_form.t_res.value = "" + res;
+        }
+    </script>
+</head>
+
+<body>
+    <a style="display: block; text-align: right;" href="lab1.html">До завдань</a>
+    <h3>Завдання 1.</h3>
+    <p>Звийчайний html абзац.</p>
+    <script>
+        document.write("Привіт, мне звати Сергій, я студент групи ІПЗ23")
+    </script>
+    <p>абзац html</p>
+    <form>
+        <input type="button" value="Click me" onclick="alert('Я народився в селі Білоберізка 07.02.2006')">
+    </form>
+    <h3>Завдання 2.</h3>
+    <form>
+        <input type="button" value="Calculate" onclick="calc()">
+    </form>
+    <h3>Завдання 3.</h3>
+    <form id="main_form">
+        <p>Перше текстове поле:</p>
+        <input type="text" size="100" onBlur="func('Текстове поле втратило фокус');"
+            onChange="func('Зміст текстового поля змінено');">
+        <p>Результат обробки подій:</p>
+        <input type="text" size="100" id="t_res" readonly>
+    </form>
+    <h3>Завдання 4.</h3>
+    <form id="fourth_form">
+        x<input type="text" id="t_x" value="10"><br>
+        y<input type="text" id="t_y" value="5"><br>
+        Result<input type="text" id="t_res" value=""><br>
+        <input type="button" onClick = "func4();" value="Розрахувати">
+    </form>
+</body>
+
+</html>
