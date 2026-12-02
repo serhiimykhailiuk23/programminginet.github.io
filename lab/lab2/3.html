@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 3 — Двовимірний масив</title>
+
+    <script>
+        let str, stb;
+
+        function fun() {
+            str = parseInt(document.getElementById("t_str").value);
+            stb = parseInt(document.getElementById("t_stb").value);
+
+            if (isNaN(str) || isNaN(stb) || str < 2 || stb < 1) {
+                alert("Введіть коректну кількість рядків (не менше 2) та стовпців (не менше 1)!");
+                return;
+            }
+
+            let res_str = "<table border='1'>";
+
+            for (let i = 1; i <= str; i++) {
+                res_str += "<tr>";
+
+                for (let j = 1; j <= stb; j++) {
+                    res_str += "<td>";
+                    res_str += "<input type='text' id='_" + i + "_" + j +
+                        "' value='" + i + j + "' size='5'>";
+                    res_str += "</td>";
+                }
+
+                res_str += "</tr>";
+            }
+
+            res_str += "</table>";
+
+            document.getElementById("main_div").innerHTML = res_str;
+            document.getElementById("result").innerHTML = "";
+        }
+
+        function fun_build() {
+            let sum = 0;
+
+            for (let j = 1; j <= stb; j++) {
+                let value = parseFloat(
+                    document.getElementById("_2_" + j).value
+                );
+
+                if (isNaN(value)) {
+                    alert("Усі елементи другого рядка повинні бути числами!");
+                    return;
+                }
+
+                sum += value;
+            }
+
+            document.getElementById("result").innerHTML =
+                "Сума елементів другого рядка = " + sum;
+        }
+    </script>
+</head>
+
+<body>
+    <a style="display: block; text-align: right;" href="lab2.html">До завдань</a>
+    
+    <h2>Створення двовимірного масиву</h2>
+
+    <form>
+        <p>
+            Кількість рядків:
+            <input type="number" id="t_str" value="5" min="2">
+        </p>
+
+        <p>
+            Кількість стовпців:
+            <input type="number" id="t_stb" value="5" min="1">
+        </p>
+
+        <input type="button" value="Створити таблицю" onclick="fun()">
+        <input type="button" value="Обчислити суму" onclick="fun_build()">
+    </form>
+
+    <br>
+
+    <div id="main_div"></div>
+
+    <h3 id="result"></h3>
+
+</body>
+
+</html>

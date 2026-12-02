@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 2</title>
+
+    <script>
+        function addSymbol(symbol) {
+            main_form.t_res.value += symbol;
+        }
+
+        function clearDisplay() {
+            main_form.t_res.value = "";
+        }
+
+        function calculate() {
+            try {
+                main_form.t_res.value = eval(main_form.t_res.value);
+            }
+            catch {
+                main_form.t_res.value = "Помилка";
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <a style="display: block; text-align: right;" href="lab2.html">До завдань</a>
+    <h3>Завдання 2. Калькулятор</h3>
+
+    <form id="main_form">
+
+        <input type="text" size="30" id="t_res" readonly>
+        <br><br>
+
+        <input type="button" value="7" onclick="addSymbol('7')">
+        <input type="button" value="8" onclick="addSymbol('8')">
+        <input type="button" value="9" onclick="addSymbol('9')">
+        <input type="button" value="/" onclick="addSymbol('/')">
+        <br>
+
+        <input type="button" value="4" onclick="addSymbol('4')">
+        <input type="button" value="5" onclick="addSymbol('5')">
+        <input type="button" value="6" onclick="addSymbol('6')">
+        <input type="button" value="*" onclick="addSymbol('*')">
+        <br>
+
+        <input type="button" value="1" onclick="addSymbol('1')">
+        <input type="button" value="2" onclick="addSymbol('2')">
+        <input type="button" value="3" onclick="addSymbol('3')">
+        <input type="button" value="-" onclick="addSymbol('-')">
+        <br>
+
+        <input type="button" value="0" onclick="addSymbol('0')">
+        <input type="button" value="." onclick="addSymbol('.')">
+        <input type="button" value="=" onclick="calculate()">
+        <input type="button" value="+" onclick="addSymbol('+')">
+        <br>
+
+        <input type="button" value="(" onclick="addSymbol('(')">
+        <input type="button" value=")" onclick="addSymbol(')')">
+        <input type="button" value="C" onclick="clearDisplay()">
+
+    </form>
+
+</body>
+
+</html>

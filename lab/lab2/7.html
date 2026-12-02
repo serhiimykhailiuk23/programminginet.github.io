@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 7 - Власний спосіб вибору імен</title>
+</head>
+
+<body>
+    <a style="display: block; text-align: right;" href="lab2.html">До завдань</a>
+
+    <h2>Власний спосіб вибору імен</h2>
+    <p>Відкрий консоль браузера клавішею F12 → Console.</p>
+
+    <script>
+        let names = [
+            "Anna",
+            "John",
+            "Edward",
+            "Michael",
+            "Olivia",
+            "David",
+            "Alex",
+            "Robert"
+        ];
+
+        let vowels = ["a", "e", "i", "o", "u"];
+
+        for (let i = 0; i < names.length; i++) {
+
+            let lastLetter = names[i][names[i].length - 1].toLowerCase();
+
+            if (vowels.includes(lastLetter)) {
+                console.log("goodbye " + names[i]);
+            } else {
+                console.log("hello " + names[i]);
+            }
+        }
+    </script>
+
+</body>
+
+</html>

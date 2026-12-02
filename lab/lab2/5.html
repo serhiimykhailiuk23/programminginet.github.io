@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 5 - Методи console</title>
+</head>
+
+<body>
+    <a style="display: block; text-align: right;" href="lab2.html">До завдань</a>
+
+    <h2>Дослідження методів console</h2>
+    <p>Відкрий консоль браузера клавішею F12 → Console.</p>
+
+    <h3 id="example">Приклад HTML-елемента</h3>
+
+    <script>
+        console.info("Це інформаційне повідомлення");
+
+        console.warn("Це попередження");
+
+        console.error("Це повідомлення про помилку");
+
+        let student = {
+            name: "Сергій",
+            age: 20,
+            group: "ІПЗ-23"
+        };
+
+        console.dir(student);
+
+        let element = document.getElementById("example");
+        console.dirxml(element);
+
+        console.time("Час виконання");
+
+        for (let i = 0; i < 1000000; i++) {
+            let result = i * 2;
+        }
+
+        console.timeEnd("Час виконання");
+
+        console.profile("Мій профіль");
+
+        for (let i = 0; i < 100000; i++) {
+            let result = i * 2;
+        }
+
+        console.profileEnd("Мій профіль");
+
+        console.assert(10 > 5, "Перша перевірка не пройдена");
+        console.assert(5 > 10, "Друга перевірка не пройдена");
+
+    </script>
+
+</body>
+
+</html>
