@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 3</title>
+    <link rel="stylesheet" href="style/style3.css">
+    <script src="script/script3.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navigation">
+            <a href="#" class="logo">My Website</a>
+
+            <button class="burger" id="burger" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="menu" id="menu">
+                <li><a href="../../index.html">Головна</a></li>
+                <li><a href="#">Про нас</a></li>
+                <li><a href="#">Послуги</a></li>
+                <li><a href="../lab3/4.html">Галерея</a></li>
+                <li><a href="lab4.html">До завдань</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="tabs">
+            <button type="button" class="tab-button active" data-tab="testing">
+                Тестування
+            </button>
+        
+            <button type="button" class="tab-button" data-tab="theory">
+                Теоретичні відомості
+            </button>
+        </div>
+        <section class="tab-content active" id="testing">
+            <h1>Test: JavaScript and Web Technologies</h1>
+
+            <form id="testForm">
+
+                <fieldset>
+                    <legend>1. Що використовується для оголошення змінної в JavaScript?</legend>
+
+                    <label>
+                        <input type="radio" name="q1" value="var" data-correct="true">
+                        var
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="print">
+                        print
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="echo">
+                        echo
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="define">
+                        define
+                    </label>
+        
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Який метод використовується для пошуку HTML-елемента за ID?</legend>
+
+                    <label>
+                        <input type="radio" name="q2" value="querySelectorAll">
+                        querySelectorAll()
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="getElementById" data-correct="true">
+                        getElementById()
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="createElement">
+                        createElement()
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="appendChild">
+                        appendChild()
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Які з наведених типів даних існують у JavaScript? (Оберіть дві відповіді)</legend>
+
+                    <label>
+                        <input type="checkbox" name="q3" value="String" data-correct="true">
+                        String
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q3" value="Boolean" data-correct="true">
+                        Boolean
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q3" value="IntegerClass">
+                        IntegerClass
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q3" value="Character">
+                        Character
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Які з наведених методів належать до роботи з DOM? (Оберіть три відповіді)</legend>
+
+                    <label>
+                        <input type="checkbox" name="q4" value="getElementById" data-correct="true">
+                        getElementById()
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q4" value="createElement" data-correct="true">
+                        createElement()
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q4" value="appendChild" data-correct="true">
+                        appendChild()
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="q4" value="calculateSum">
+                        calculateSum()
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>5. Який HTML-тег використовується для створення посилання?</legend>
+
+                    <select name="q5">
+                        <option value="">Select an answer</option>
+                        <option value="div">div</option>
+                        <option value="a" data-correct="true">a</option>
+                        <option value="p">p</option>
+                        <option value="img">img</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>6. Які з наведених операторів є арифметичними в JavaScript? (Оберіть три відповіді)</legend>
+
+                    <select name="q6" multiple size="4">
+                        <option value="+" data-correct="true">+</option>
+                        <option value="-" data-correct="true">-</option>
+                        <option value="*" data-correct="true">*</option>
+                        <option value="&&">&&</option>
+                    </select>
+
+                    <p class="hint">Для вибору декількох варіантів утримуйте Ctrl під час натискання.</p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>7. Яке ключове слово використовується для оголошення константи в JavaScript?</legend>
+
+                    <input type="text" id="q7" name="q7" placeholder="Enter your answer">
+                </fieldset>
+
+                <button type="submit">Завершити тестування</button>
+            </form>
+
+            <div id="results"></div>
+        </section>
+        <section class="tab-content" id="theory">
+            <h1>Теоретичні відомості</h1>
+        
+            <h2>1. Змінні в JavaScript</h2>
+            <p>
+                Для оголошення змінних у JavaScript використовуються
+                ключові слова var, let і const. var має функціональну
+                область видимості, let дозволяє змінювати значення змінної,
+                а const використовується для оголошення змінних,
+                яким не можна повторно присвоїти значення.
+            </p>
+        
+            <h2>2. Робота з DOM</h2>
+            <p>
+                DOM (Document Object Model) — це об'єктна модель документа,
+                яка дозволяє JavaScript взаємодіяти з HTML-елементами.
+                getElementById() знаходить елемент за його ID,
+                createElement() створює новий елемент,
+                а appendChild() додає його до іншого елемента.
+            </p>
+        
+            <h2>3. Типи даних JavaScript</h2>
+            <p>
+                JavaScript підтримує такі типи даних, як String (рядки),
+                Number (числа), Boolean (логічні значення),
+                Undefined, Null, BigInt і Symbol.
+            </p>
+        
+            <h2>4. HTML-посилання</h2>
+            <p>
+                Для створення посилань у HTML використовується тег
+                &lt;a&gt;. Атрибут href визначає адресу,
+                на яку веде посилання.
+            </p>
+        
+            <h2>5. Арифметичні оператори</h2>
+            <p>
+                До основних арифметичних операторів JavaScript належать:
+                + (додавання), - (віднімання), * (множення),
+                / (ділення), % (остача від ділення) та ** (піднесення до степеня).
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>
