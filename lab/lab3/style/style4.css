@@ -1,0 +1,23 @@
+.gallery {
+    width: 500px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 25px;
+    cursor: pointer;
+}

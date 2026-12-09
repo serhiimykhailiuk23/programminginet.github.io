@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#tree {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+#tree ul {
+    padding-left: 25px;
+}
+
+.tree-link {
+    color: #1769aa;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.tree-link:hover {
+    color: #d35400;
+}
+
+.hidden {
+    display: none;
+}
+
+li {
+    margin: 8px 0;
+}
